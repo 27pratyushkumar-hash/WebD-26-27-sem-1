@@ -1,0 +1,38 @@
+h1 {
+    background-color: lightgray;
+    text-align: center;
+
+}
+span {
+    color: red;
+}
+
+li {
+    text-align: center;
+    display: inline-block;
+     background-color: lightblue;
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.inline{
+      text-align: center;
+    display: inline;
+     background-color:green;
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+    margin: 10px;
+}
+.circle{
+    background-color: blue;
+    border-radius: 50%;
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    padding: 5px;
+    display: inline-block;
+    margin: 20px;
+}
