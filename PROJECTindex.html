@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cricket World</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #e8f5e9;
+            text-align: center;
+        }
+
+        header {
+            background-color: darkgreen;
+            color: white;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: black;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        .card {
+            background-color: white;
+            margin: 15px auto;
+            padding: 20px;
+            width: 70%;
+            border-radius: 10px;
+            box-shadow: 2px 2px 8px gray;
+        }
+
+        .card h3 {
+            color: darkgreen;
+        }
+
+        .banner {
+            background-color: #c8e6c9;
+            padding: 30px;
+        }
+
+        input, textarea {
+            width: 70%;
+            padding: 10px;
+            margin: 8px;
+        }
+
+        button {
+            background-color: darkgreen;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+        }
+
+        footer {
+            background-color: darkgreen;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <h1>🏏 CRICKET WORLD</h1>
+        <p>Your Favourite Cricket Website</p>
+    </header>
+
+    <!-- Navigation -->
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#live">Live Score</a>
+        <a href="#matches">Matches</a>
+        <a href="#players">Players</a>
+        <a href="#teams">Teams</a>
+        <a href="#news">News</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home -->
+
+    <div class="banner" id="home">
+        <h2>Welcome to Cricket World</h2>
+        <p>Get all cricket updates at one place!</p>
+        <h3>Enjoy the World of Cricket</h3>
+    </div>
+
+    <!-- Live Score -->
+
+    <section id="live">
+
+        <h2>LIVE MATCH SCORE</h2>
+
+        <div class="card">
+            <h3>India vs Australia</h3>
+            <h1>IND 185/4</h1>
+            <p>Overs: 18.2</p>
+            <p>India is batting</p>
+        </div>
+
+        <div class="card">
+            <h3>England vs Pakistan</h3>
+            <h1>ENG 150/3</h1>
+            <p>Overs: 16.0</p>
+            <p>England is batting</p>
+        </div>
+
+    </section>
+
+    <!-- Upcoming Matches -->
+
+    <section id="matches">
+
+        <h2>UPCOMING MATCHES</h2>
+
+        <div class="card">
+            <h3>India vs England</h3>
+            <p>Date: 30 December 2026</p>
+            <p>Format: ODI</p>
+        </div>
+
+        <div class="card">
+            <h3>Australia vs Pakistan</h3>
+            <p>Date: 2 January 2027</p>
+            <p>Format: T20</p>
+        </div>
+
+        <div class="card">
+            <h3>India vs South Africa</h3>
+            <p>Date: 5 January 2027</p>
+            <p>Format: Test</p>
+        </div>
+
+    </section>
+
+    <!-- Match Results -->
+
+    <section id="results">
+
+        <h2>RECENT MATCH RESULTS</h2>
+
+        <div class="card">
+            <h3>India vs New Zealand</h3>
+            <p>India won by 5 wickets.</p>
+        </div>
+
+        <div class="card">
+            <h3>Australia vs England</h3>
+            <p>Australia won by 20 runs.</p>
+        </div>
+
+    </section>
+
+    <!-- Top Players -->
+
+    <section id="players">
+
+        <h2>TOP PLAYERS</h2>
+
+        <div class="card">
+            <h3>Virat Kohli</h3>
+            <p>Team: India</p>
+            <p>Role: Batsman</p>
+        </div>
+
+        <div class="card">
+            <h3>Rohit Sharma</h3>
+            <p>Team: India</p>
+            <p>Role: Batsman</p>
+        </div>
+
+        <div class="card">
+            <h3>Jasprit Bumrah</h3>
+            <p>Team: India</p>
+            <p>Role: Bowler</p>
+        </div>
+
+    </section>
+
+    <!-- Teams -->
+
+    <section id="teams">
+
+        <h2>CRICKET TEAMS</h2>
+
+        <div class="card">
+            <h3>India</h3>
+            <p>Indian Cricket Team</p>
+        </div>
+
+        <div class="card">
+            <h3>Australia</h3>
+            <p>Australian Cricket Team</p>
+        </div>
+
+        <div class="card">
+            <h3>England</h3>
+            <p>England Cricket Team</p>
+        </div>
+
+    </section>
+
+    <!-- Cricket News -->
+
+    <section id="news">
+
+        <h2>CRICKET NEWS</h2>
+
+        <div class="card">
+            <h3>Latest Cricket Updates</h3>
+            <p>Get the latest cricket information.</p>
+        </div>
+
+        <div class="card">
+            <h3>Player Updates</h3>
+            <p>Know about your favourite players.</p>
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h2>CONTACT US</h2>
+
+        <div class="card">
+
+            <form>
+                <p>Name:</p>
+                <input type="text" placeholder="Enter your name">
+
+                <p>Email:</p>
+                <input type="email" placeholder="Enter your email">
+
+                <p>Message:</p>
+                <textarea rows="4" placeholder="Write your message"></textarea>
+
+                <br><br>
+
+                <button type="submit">Submit</button>
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <h2>CRICKET WORLD</h2>
+        <p>Your Favourite Cricket Website</p>
+        <p>©️ 2026 Cricket World</p>
+        <p>Made by Student</p>
+    </footer>
+
+</body>
+</html>
